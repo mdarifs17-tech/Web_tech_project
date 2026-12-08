@@ -1,0 +1,172 @@
+
+/* Header */
+#header {
+    background-color: #123c69;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    border: 2px solid #0b2545;
+    box-shadow: 0 4px 8px rgb(115, 7, 187);
+}
+
+#header h1 {
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+#header p {
+    font-size: 16px;
+}
+
+/* Body */
+body {
+    background-color: #f4f8fc;
+    margin: 0;
+    padding: 20px;
+    color: #333333;
+    font-family: Arial, sans-serif;
+}
+
+/* Form */
+#registration-form {
+    max-width: 750px;
+    margin: 30px auto;
+}
+
+#registration {
+    background-color: #eaf4ff;
+    padding: 15px;
+    border: 2px solid #89b6e3;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px #c5d9ed;
+}
+
+#registration legend {
+    background-color: #123c69;
+    color: white;
+    padding: 10px 15px;
+    border: 1px solid #0b2545;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+/* Table */
+#registration table {
+    width: 100%;
+    border-spacing: 10px;
+}
+
+#registration td {
+    padding: 5px;
+    vertical-align: top;
+}
+
+#registration td:first-child {
+    width: 35%;
+}
+
+/* Labels */
+#registration label {
+    color: #123c69;
+    font-weight: bold;
+}
+
+/* Input fields */
+#registration input[type="text"],
+#registration input[type="email"],
+#registration input[type="tel"],
+#registration input[type="date"],
+#registration input[type="password"],
+#registration select {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #89b6e3;
+    border-radius: 5px;
+    box-sizing: border-box;
+    background-color: white;
+    font-size: 15px;
+}
+
+/* Focus */
+#registration input:focus,
+#registration select:focus {
+    outline: none;
+    border-color: #2471a3;
+    box-shadow: 0 0 5px #89b6e3;
+}
+
+/* Error message */
+.error-message {
+    color: red;
+    font-size: 13px;
+    margin: 5px 0 0 0;
+}
+
+/* Invalid input */
+.error {
+    border: 2px solid red !important;
+}
+
+/* Valid input */
+.success {
+    border: 2px solid green !important;
+}
+
+/* Success message */
+#success-message {
+    color: green;
+    text-align: center;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+/* Buttons */
+.buttons {
+    text-align: center;
+}
+
+#register-btn,
+#clear-btn {
+    padding: 12px 25px;
+    margin: 10px 5px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 15px;
+    font-weight: bold;
+}
+
+#register-btn {
+    background-color: #123c69;
+    color: white;
+}
+
+#register-btn:hover {
+    background-color: #2471a3;
+}
+
+#clear-btn {
+    background-color: #d9e2ec;
+    color: #123c69;
+}
+
+#clear-btn:hover {
+    background-color: #e21e32;
+    color: white;
+}
+
+/* Footer */
+#footer {
+    background-color: #123c69;
+    color: white;
+    padding: 15px;
+    margin-top: 20px;
+    border: 2px solid #0b2545;
+    box-shadow: 0 4px 8px gray;
+    text-align: center;
+}
+
+#footer p {
+    margin: 5px;
+    font-size: 15px;
+}

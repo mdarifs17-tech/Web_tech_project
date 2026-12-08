@@ -1,11 +1,81 @@
+
 <!DOCTYPE html>
-<html lang="en">
+<html>
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Smart Parking Management System</title>
+    <link rel="stylesheet" href="css/login.css">
 </head>
+
 <body>
-    
+
+    <header id="header">
+        <h1>Smart Parking Management System</h1>
+        <p>Find Your Parking Space</p>
+    </header>
+
+    <form action="../submit.html" mathod="post" id="login-form">
+
+        <fieldset id="login-box">
+
+            <center>
+                <h3>Login To Your Account</h3>
+            </center>
+
+            <fieldset id="login-info">
+                <legend>Login Information</legend>
+
+                <table>
+                    <tr>
+                        <td><h4>Email Address</h4></td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <input type="email" name="email" placeholder="Enter your email">
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td><h4>Password</h4></td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <input type="password" name="password"  placeholder="Enter your password" >
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>
+                            <input type="checkbox" name="remember">
+                            Remember me
+                        </td>
+                    </tr>
+                </table>
+
+                <center>
+                    <input type="submit" value="Login" id="login-btn">
+                    <input type="reset" value="Clear" id="clear-btn">
+                </center>
+
+                <p class="links">
+                    <a href="forgotpassword.html">Forgot Password?</a>
+                </p>
+
+                <p class="signup">
+                    Don't have an account?
+                    <a href="signup.html">Sign Up</a>
+                </p>
+
+            </fieldset>
+        </fieldset>
+
+    </form>
+
+    <footer id="footer">
+        <center>
+            <p>Smart Parking Management System</p>
+            <p>Park Smarter. Live Better.</p>
+        </center>
+    </footer>
+
 </body>
 </html>
